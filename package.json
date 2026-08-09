@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "dependencies": {
-    "@babel/core": "^7.4.5"
+    "@babel/core": "^7.29.6"
   },
   "scripts": {
     "start": "node scripts/start.js",
